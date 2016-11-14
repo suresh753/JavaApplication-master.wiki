@@ -1,0 +1,6 @@
+Welcome to the JavaApplication-master wiki! daksldfjasdfjjjjjjjjjjjaskldf
+asdlkkfalskjdf
+aslklkdfjklasjdf
+asdkfjklasdjfkljaslkdjfjaskdjflasjdfjlkjasljdflkvkjasnd
+aslkdflkasdlkf asdkfjlkasjdfjkslad askdfjansdfn
+
